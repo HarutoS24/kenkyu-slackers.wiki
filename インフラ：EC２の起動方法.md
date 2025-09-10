@@ -50,5 +50,9 @@ DB_PORT=""
 DB_PASSWORD=""
 ```
 
+現状：DB接続失敗中
+
+<img width="491" height="21" alt="スクリーンショット 2025-09-10 12 30 17" src="https://github.com/user-attachments/assets/5a233db0-e23d-4376-96d1-5c29c288ac0d" />
+
 
 
