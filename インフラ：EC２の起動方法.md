@@ -41,7 +41,4 @@ WantedBy=multi-user.target
 <img width="304" height="61" alt="スクリーンショット 2025-09-10 11 05 45" src="https://github.com/user-attachments/assets/73a64e6d-3b59-4a44-95f9-9a528d6ff51d" />
 
 
-## アーキテクチャ図
-
-<img width="658" height="429" alt="スクリーンショット 2025-09-10 11 12 24" src="https://github.com/user-attachments/assets/8856cf0f-2d13-46d8-8300-8aceba32c9a6" />
 
