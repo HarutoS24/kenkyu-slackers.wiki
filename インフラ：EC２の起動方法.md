@@ -13,8 +13,11 @@ ssh -i "SSHキー.pem" ec2-user@PublicIP
 ※SSHキーがあるディレクトリで作業する必要があります
 下記のように接続ができます
 <img width="562" height="144" alt="スクリーンショット 2025-09-10 11 28 43" src="https://github.com/user-attachments/assets/a72fc98c-8c36-4d71-8cbe-06914c4ee436" />
+
 ビルドされたファイルを手動実行
+```
 sudo systemctl restart kenkyu-slackers
+```
 
 ## systemd
 ```
