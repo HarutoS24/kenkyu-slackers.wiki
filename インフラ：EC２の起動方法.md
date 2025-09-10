@@ -38,10 +38,12 @@ Environment=PORT=8080
 [Install]
 WantedBy=multi-user.target
 ```
-
-ローカルで値をとれていることは確認
-
-<img width="304" height="61" alt="スクリーンショット 2025-09-10 11 05 45" src="https://github.com/user-attachments/assets/73a64e6d-3b59-4a44-95f9-9a528d6ff51d" />
+.env
+```
+OPENAPI_KEY=""
+DB_PORT=""
+DB_PASSWORD=""
+```
 
 
 
