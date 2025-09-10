@@ -16,7 +16,7 @@ ssh -i "SSHキー.pem" ec2-user@PublicIP
 
 ビルドされたファイルを手動実行
 ```
-sudo systemctl restart kenkyu-slackers
+systemctl restart kenkyu-slackers
 ```
 
 ## systemd
@@ -37,6 +37,11 @@ Environment=PORT=8080
 
 [Install]
 WantedBy=multi-user.target
+```
+
+設定の更新
+```
+systemctl daemon-reload
 ```
 .env
 ```
